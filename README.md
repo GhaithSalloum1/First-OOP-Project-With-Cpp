@@ -40,7 +40,7 @@ I had a lot of fun creating these methods and experimenting with them. I hope th
 
 ## How to Run
 
-1. Clone the repository:
+1. Clone the repository (using Git Bash):
 
 ```bash
 git clone https://github.com/your-username/First-OOP-Project-With-Cpp.git
